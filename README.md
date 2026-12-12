@@ -977,6 +977,8 @@ Extensive script testing provided by Zuzanna Mackiewicz has been a great help in
 
 Assistance provided by [OpenBabel Community](http://openbabel.org) was greatly appreciated.
 
+This research was supported by the Foundation for Polish Science and the EU European Regional Development Fund (grant number POIR.04.04.00-00-3CF0/16 to J.M.B.) and National Science Centre, Poland (grant number 2020/39/B/NZ2/03127 to F.S.).
+
 # How to cite
 
 If you use this software, please cite:
